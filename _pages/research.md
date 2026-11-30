@@ -20,7 +20,10 @@ G. Dutot<sup>\*</sup>, M. Zaffran<sup>\*</sup>, O. Féron, Y. Goude
 
 #### Publications
 
-- *Momentum Smooths the Path to Gradient Equilibrium*  
+- *Momentum Smooths the Path to Gradient Equilibrium* 
+    <span style="float:right;">
+        <a href="http://mzaffran.github.io/research/momentum-geq"> <i class="fas fa-fw fa-folder-open"></i>  </a>
+    </span>   
 J. V. Romano, M. Zaffran, R. J. Tibshirani  
 *NeurIPS*, 2026  
 
