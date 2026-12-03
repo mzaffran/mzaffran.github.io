@@ -20,12 +20,13 @@ G. Dutot<sup>\*</sup>, M. Zaffran<sup>\*</sup>, O. Féron, Y. Goude
 
 #### Publications
 
-- *Momentum Smooths the Path to Gradient Equilibrium* 
+- [*Momentum Smooths the Path to Gradient Equilibrium*](https://openreview.net/pdf?id=BtK0caAJ21) 
     <span style="float:right;">
         <a href="http://mzaffran.github.io/research/momentum-geq"> <i class="fas fa-fw fa-folder-open"></i>  </a>
     </span>   
 J. V. Romano, M. Zaffran, R. J. Tibshirani  
 *NeurIPS*, 2026  
+[arXiv](https://arxiv.org/abs/2611.40286)  
 
 - [*Conformal Prediction with Missing Values*](https://proceedings.mlr.press/v202/zaffran23a.html)
     <span style="float:right;">
